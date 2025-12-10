@@ -1,0 +1,16 @@
+*.rar
+*.zip
+*.log
+*.exe
+**/run/
+​**/log/
+​**/cache/
+app/log/
+log/
+# 忽略 Python 虚拟环境目录
+venv/
+.venv/
+env/
+ENV/
+venv.bak/
+venv_bak/
